@@ -1,0 +1,249 @@
+{
+  // ===================================================================
+  //  1. ASOSIY TAHRIRLOVCHI (EDITOR)
+  // ===================================================================
+  "editor.tabSize": 2,
+  "editor.wordWrap": "on",
+  "editor.wrappingIndent": "same",
+  "editor.folding": true,
+  "editor.smoothScrolling": true,
+  "editor.scrollBeyondLastLine": true,
+  "editor.multiCursorModifier": "ctrlCmd",
+  "editor.linkedEditing": true,
+  "editor.gotoLocation.multipleDefinitions": "goto",
+  "editor.inlineSuggest.enabled": true,
+  "editor.accessibilitySupport": "off",
+
+  // --- Kursor va Tanlash ---
+  "editor.cursorBlining": "expand",
+  "editor.cursorStyle": "line-thin",
+  "editor.cursorSmoothCaretAnimation": "explicit",
+
+  // --- Takliflar (Suggestions) ---
+  "editor.suggestSelection": "first",
+  // 0 o'rniga 10ms - bu siz terayotganda chalg'itishning oldini oladi
+  "editor.quickSuggestionsDelay": 10,
+  "editor.renderControlCharacters": false,
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+
+  // ===================================================================
+  //  2. KO'RINISH VA SHAKL (APPEARANCE & THEME)
+  // ===================================================================
+  "workbench.colorTheme": "Visual Studio Dark",
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.productIconTheme": "fluent-icons",
+
+  // --- Shriftlar (Fonts) ---
+  // Izoh: Bu shriftlar tizimingizda o'rnatilgan bo'lishi kerak!
+  "editor.fontFamily": "Jetbrains Mono",
+  "editor.fontSize": 16,
+  "editor.fontLigatures": true,
+  "editor.inlayHints.fontFamily": "PragmataPro",
+
+  // --- Minimalistik Interfeys ---
+  // Yon panel o'ng tomonda
+  "workbench.sideBar.location": "left",
+  // Holat paneli (Status Bar) YOQILDI. Bu juda muhim!
+  // (Git branch, xatolar soni, ESLint holatini ko'rsatadi)
+  "workbench.statusBar.visible": true,
+  "editor.minimap.enabled": false,
+  "editor.glyphMargin": false,
+  "editor.hideCursorInOverviewRuler": true,
+  // Skrollbarlarni yashirish (shaxsiy xohishingizga ko'ra)
+  "editor.scrollbar.horizontal": "auto",
+  "editor.scrollbar.vertical": "auto",
+  // Keraksiz UI elementlarini yashirish
+  "window.commandCenter": false,
+  "workbench.layoutControl.enabled": false,
+  "workbench.editor.empty.hint": "hidden",
+  "window.density.editorTabHeight": "compact",
+  "debug.toolBarLocation": "hidden",
+
+  // --- Kod o'qilishini yaxshilash ---
+  // Qavslarni ranglash YOQILDI. Bu kod bloklarini ajratish uchun juda foydali.
+  "editor.bracketPairColorization.enabled": true,
+  // Joriy satrni faqat raqamlar yonida belgilaydi
+  "editor.renderLineHighlight": "gutter",
+
+  // --- Breadcrumbs (Minimal sozlandi) ---
+  "breadcrumbs.icons": false,
+  "breadcrumbs.showKeys": false,
+  "breadcrumbs.showFiles": false,
+  "breadcrumbs.symbolPath": "off",
+  "breadcrumbs.showArrays": false,
+  "breadcrumbs.showEvents": false,
+  "breadcrumbs.showFields": false,
+  "breadcrumbs.showClasses": false,
+  "breadcrumbs.showMethods": false,
+  "breadcrumbs.showBooleans": false,
+  "breadcrumbs.showFunctions": false,
+  "breadcrumbs.showConstants": false,
+  "breadcrumbs.showEnumMembers": false,
+  "breadcrumbs.showConstructors": false,
+
+  // ===================================================================
+  //  3. KOD FORMATLASH VA SIFAT (FORMATTING & LINTING)
+  // ===================================================================
+
+  // --- Standart: Tab o'rniga Bo'shliq (Spaces) ---
+  // Izoh: Professional JS/TS dunyosida 99% loyihalar bo'shliqlarni ishlatadi.
+  // Bu jamoaviy ishlash uchun standart hisoblanadi.
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": true,
+
+  // --- Saqlashda avtomatik harakatlar (Auto-Save Actions) ---
+  "files.autoSave": "afterDelay",
+  "editor.formatOnSave": true,
+  // Bu eng muhim qismlardan biri:
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit",
+    // ESLint xatolarini avtomatik tuzatadi
+    "source.fixAll.eslint": "explicit",
+    // Stylelint xatolarini avtomatik tuzatadi
+    "source.fixAll.stylelint": "explicit"
+  },
+
+  // --- Prettier Sozlamalari (Sizning xohishingiz bo'yicha) ---
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "prettier.semi": false,
+  "prettier.singleQuote": true,
+  "prettier.jsxSingleQuote": true,
+  "prettier.arrowParens": "avoid",
+  // "insertSpaces: true" ga mos ravishda buni "false" qilamiz:
+  "prettier.useTabs": false,
+
+  // ===================================================================
+  //  4. FAYLLAR VA EXPLORER
+  // ===================================================================
+  "explorer.compactFolders": false,
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+
+  // --- Fayllarni uyalash (File Nesting) ---
+  // Bog'liq fayllarni bitta fayl ostida guruhlaydi (juda toza ko'rinish beradi)
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb",
+    "tailwind.config.js": "tailwind.config.ts, postcss.config.js, postcss.config.mjs",
+    ".env": ".env.local, .env.development, .env.production, .env.example",
+    ".gitignore": ".gitattributes, .gitmodules",
+    "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+    "*.jsx": "${capture}.js",
+    "*.ts": "${capture}.js, ${capture}.d.ts, ${capture}.d.ts.map",
+    "*.tsx": "${capture}.ts, ${capture}.js"
+  },
+
+  // --- Explorer daraxti ko'rinishi ---
+  "workbench.tree.indent": 12,
+  "workbench.tree.renderIndentGuides": "classic",
+
+  // --- Yashiriladigan fayllar (Exclude) ---
+  "files.exclude": {
+    "**/.expo": true,
+    "**/.expo-shared": true,
+    "**/.idea": true,
+    "**/.next": true,
+    "**/dist": true,
+    // Keng tarqalgan keraksiz fayllarni qo'shamiz:
+    "**/.git": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/CVS": true,
+    "**/.DS_Store": true,
+    "**/node_modules": true,
+    "**/bower_components": true,
+    "**/tmp": true
+  },
+
+  // ===================================================================
+  //  5. TERMINAL
+  // ===================================================================
+  "terminal.integrated.fontSize": 15,
+  "terminal.integrated.fontFamily": "MesloLGS NF",
+  "terminal.integrated.cursorBlinking": true,
+  "terminal.integrated.shellIntegration.enabled": true,
+
+  // ===================================================================
+  //  6. TILLAR BO'YICHA SOZLAMALAR
+  // ===================================================================
+
+  // --- HTML / Emmet ---
+  "html.autoClosingTags": true,
+  "emmet.triggerExpansionOnTab": true,
+  "emmet.includeLanguages": {
+    "blade": "html",
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+
+  // --- JavaScript / TypeScript ---
+  "javascript.autoClosingTags": true,
+  "typescript.autoClosingTags": true,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "typescript.preferences.quoteStyle": "single",
+  "javascript.preferences.quoteStyle": "single",
+  "javascript.format.semicolons": "remove",
+  "typescript.format.semicolons": "remove",
+  // Eskirgan sozlama o'rniga yangi format:
+  "javascript.implicitProjectConfig.experimentalDecorators": true,
+  "typescript.implicitProjectConfig.experimentalDecorators": true,
+
+  // ===================================================================
+  //  7. BOSHQA SOZLAMALAR (GIT, DEBUG, UMUMIY)
+  // ===================================================================
+
+  // --- Git ---
+  "git.enableSmartCommit": true,
+  "git.openRepositoryInParentFolders": "never",
+
+  // --- Debug ---
+  "debug.focusWindowOnBreak": false,
+  "debug.showInlineBreakpointCandidates": false,
+  "debug.showBreakpointsInOverviewRuler": false,
+
+  // --- Umumiy ---
+  "window.openFilesInNewWindow": "off",
+  "workbench.startupEditor": "newUntitledFile",
+  "window.confirmBeforeClose": "keyboardOnly",
+
+  // --- Kengaytmalar uchun (Extensions) ---
+  "liveServer.settings.donotShowInfoMsg": true,
+  "settingsSync.ignoredExtensions": ["arickho.matey-vscode"],
+
+  // (Sizning asl token ranglaringiz saqlab qolindi)
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": [
+          "comment",
+          "entity.name.type.class",
+          "keyword",
+          "constant",
+          "storage.modifier",
+          "storage.type.class.js"
+        ],
+        "settings": { "fontStyle": "italic" }
+      },
+      {
+        "scope": [
+          "invalid",
+          "keyword.operator",
+          "constant.numeric.css",
+          "keyword.other.unit.px.css",
+          "constant.numeric.decimal.js",
+          "constant.numeric.json"
+        ],
+        "settings": { "fontStyle": "" }
+      }
+    ]
+  },
+  "workbench.colorCustomizations": {
+    "editorOverviewRuler.errorForeground": "#0000",
+    "editorOverviewRuler.warningForeground": "#0000",
+    "editorOverviewRuler.infoForeground": "#0000"
+  }
+}
